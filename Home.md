@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://peblix-dev.github.io/Peblix/Peblix-Website-Assets/peblix-hero-banner.jpg" alt="Peblix — Free & Open-Source Windows AI Desktop Companion" width="100%" />
+  <img src="https://raw.githubusercontent.com/peblix-dev/Peblix/main/assets/banner.png" alt="Peblix — Free & Open-Source Windows AI Desktop Companion" width="100%" />
 </p>
 
 # Welcome to the Peblix Wiki
